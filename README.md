@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0217-contains-duplicate](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0819-most-common-word](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0819-most-common-word) |
 ## Prefix Sum
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0819-most-common-word](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0819-most-common-word) |
 ## String
 |  |
@@ -39,4 +41,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
