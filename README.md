@@ -28,11 +28,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0819-most-common-word](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0819-most-common-word) |
 ## String
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
+| [0242-valid-anagram](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0819-most-common-word](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0819-most-common-word) |
 ## Counting
 |  |
@@ -46,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/muhammedShafiKT/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 ## Stack
 |  |
 | ------- |
